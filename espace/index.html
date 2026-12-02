@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mes commandes | Espace Cata</title>
+<meta name="description" content="Espace de Cata : commandes, paiements à vérifier, livraisons.">
+<meta name="theme-color" content="#071A36">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mes commandes | Espace Cata">
+<meta property="og:description" content="Espace de Cata : commandes, paiements à vérifier, livraisons.">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/css/cata.css?v=20261202a">
+</head>
+<body data-page="espace-commandes" data-base="../" class="espace-corps">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<p class="demo">Maquette de démonstration pour <b>Cata cosmétique</b> : les commandes restent sur cet appareil.</p>
+<header class="entete entete-espace"><div class="cadre">
+  <a class="logo" href="../espace/index.html"><span class="mot">Cata</span><small>Mon espace</small></a>
+  <a class="bouton bouton-discret" href="../index.html">La boutique</a>
+  <button class="icone-bouton" type="button" data-sortir aria-label="Fermer mon espace"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h5v16h-5M10 8l-4 4 4 4M6 12h10"/></svg></button>
+</div></header>
+<nav class="nav-espace" aria-label="Mon espace">
+  <a href="../espace/index.html" aria-current="page">Commandes</a>
+  <a href="../espace/concours.html">Jeu-concours</a>
+  <a href="../espace/demandes.html">Demandes des clientes</a>
+  <a href="../espace/produits.html">Produits</a>
+  <a href="../espace/reglages.html">Réglages</a>
+</nav>
+<main id="contenu">
+<div class="cadre page-tete espace-tete"><h1>Mes commandes</h1></div>
+<div class="porte" data-porte>
+  <h2 style="font-size:28px">Entre ton code</h2>
+  <p class="vide-texte">Ici, tu vois toutes les commandes, tu vérifies les paiements et tu changes les prix.</p>
+  <form class="formulaire" data-form-code>
+    <div class="champ"><label for="code-espace">Code d’accès</label><input id="code-espace" name="code" type="password" inputmode="numeric" autocomplete="current-password" required></div>
+    <button class="bouton bouton-plein bouton-large" type="submit">Entrer</button>
+  </form>
+  <p class="note">Démonstration : le code est <b>2026</b>.</p>
+</div>
+<div class="cadre" data-espace hidden>
+  <div class="page-tete" style="padding-bottom:0"></div>
+  <div class="tableau-bord">
+    <button class="chiffre" type="button" data-onglet="recue" aria-pressed="true"><b data-compteur="recue">0</b><span>À vérifier</span></button>
+    <button class="chiffre" type="button" data-onglet="payee" aria-pressed="false"><b data-compteur="payee">0</b><span>À préparer</span></button>
+    <button class="chiffre" type="button" data-onglet="route" aria-pressed="false"><b data-compteur="route">0</b><span>En route</span></button>
+    <button class="chiffre" type="button" data-onglet="livree" aria-pressed="false"><b data-compteur="livree">0</b><span>Livrées</span></button>
+    <div class="chiffre encaisse"><span>Paiements vérifiés aujourd’hui</span><b data-encaisse>0 F CFA</b></div>
+  </div>
+  <div class="outils-espace">
+    <div class="recherche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><input type="search" data-recherche-commande placeholder="Numéro, nom, téléphone ou code de transfert" aria-label="Chercher une commande"></div>
+    <button class="bouton" type="button" data-preparer>Liste à préparer</button>
+    <button class="bouton bouton-discret" type="button" data-exporter>Télécharger (Excel)</button>
+    <button class="bouton bouton-discret" type="button" data-onglet="tout" aria-pressed="false">Tout voir</button>
+  </div>
+  <ul class="liste-commandes" data-liste-commandes></ul>
+  <dialog data-dialogue-preparer><h2 style="font-size:22px">À préparer (commandes payées)</h2><ul></ul><button class="bouton bouton-plein" type="button" data-fermer>Fermer</button></dialog>
+  <dialog data-visionneuse><img alt="Capture du reçu envoyée par la cliente"><p></p><button class="bouton bouton-plein" type="button" data-fermer>Fermer</button></dialog>
+</div>
+</main>
+<script src="../assets/js/catalogue.js?v=20261202a" defer></script>
+<script src="../assets/js/boutique.js?v=20261202a" defer></script>
+</body>
+</html>

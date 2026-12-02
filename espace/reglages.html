@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réglages | Espace Cata</title>
+<meta name="description" content="Numéros Amana et NITA, frais de livraison, message de la boutique.">
+<meta name="theme-color" content="#071A36">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Réglages | Espace Cata">
+<meta property="og:description" content="Numéros Amana et NITA, frais de livraison, message de la boutique.">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/css/cata.css?v=20261202a">
+</head>
+<body data-page="espace-reglages" data-base="../" class="espace-corps">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<p class="demo">Maquette de démonstration pour <b>Cata cosmétique</b> : les commandes restent sur cet appareil.</p>
+<header class="entete entete-espace"><div class="cadre">
+  <a class="logo" href="../espace/index.html"><span class="mot">Cata</span><small>Mon espace</small></a>
+  <a class="bouton bouton-discret" href="../index.html">La boutique</a>
+  <button class="icone-bouton" type="button" data-sortir aria-label="Fermer mon espace"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h5v16h-5M10 8l-4 4 4 4M6 12h10"/></svg></button>
+</div></header>
+<nav class="nav-espace" aria-label="Mon espace">
+  <a href="../espace/index.html">Commandes</a>
+  <a href="../espace/concours.html">Jeu-concours</a>
+  <a href="../espace/demandes.html">Demandes des clientes</a>
+  <a href="../espace/produits.html">Produits</a>
+  <a href="../espace/reglages.html" aria-current="page">Réglages</a>
+</nav>
+<main id="contenu">
+<div class="cadre page-tete espace-tete"><h1>Réglages</h1></div>
+<div class="porte" data-porte>
+  <h2 style="font-size:28px">Entre ton code</h2>
+  <p class="vide-texte">Ici, tu vois toutes les commandes, tu vérifies les paiements et tu changes les prix.</p>
+  <form class="formulaire" data-form-code>
+    <div class="champ"><label for="code-espace">Code d’accès</label><input id="code-espace" name="code" type="password" inputmode="numeric" autocomplete="current-password" required></div>
+    <button class="bouton bouton-plein bouton-large" type="submit">Entrer</button>
+  </form>
+  <p class="note">Démonstration : le code est <b>2026</b>.</p>
+</div>
+<div class="etroit" data-espace hidden style="padding-bottom:60px">
+  <div class="page-tete"></div>
+  <form class="formulaire" data-form-reglages>
+    <fieldset><legend>Où les clientes envoient l’argent</legend>
+      <div class="champ"><label for="r-an">Amana : nom du compte</label><input id="r-an" name="amana_nom"></div>
+      <div class="champ"><label for="r-anu">Amana : numéro</label><input id="r-anu" name="amana_numero" type="tel"></div>
+      <div class="champ"><label for="r-nn">NITA : nom du compte</label><input id="r-nn" name="nita_nom"></div>
+      <div class="champ"><label for="r-nnu">NITA : numéro</label><input id="r-nnu" name="nita_numero" type="tel"></div>
+    </fieldset>
+    <fieldset><legend>Livraison et boutique</legend>
+      <div class="champ"><label for="r-frais">Frais de livraison à Niamey (F CFA, vide = à régler au livreur)</label><input id="r-frais" name="fraisNiamey" type="number" inputmode="numeric" min="0" step="250"></div>
+      <div class="champ"><label for="r-band">Message en haut de la boutique (jeu-concours, promo…)</label><input id="r-band" name="bandeau" maxlength="140"></div>
+      <div class="choix"><label><input type="checkbox" name="ouvert"><span><b>Commandes ouvertes</b><span>Décoche pour faire une pause (rupture, voyage…).</span></span></label></div>
+      <div class="champ" style="margin-top:14px"><label for="r-code">Code d’accès à mon espace</label><input id="r-code" name="code" inputmode="numeric"></div>
+    </fieldset>
+    <button class="bouton bouton-plein bouton-large" type="submit">Enregistrer</button>
+  </form>
+  <div class="carte-blanche" style="margin-top:30px"><h2 style="font-size:20px">Remettre la démonstration à zéro</h2><p class="vide-texte">Efface les commandes passées pendant l’essai et remet les commandes d’exemple.</p><button class="bouton bouton-discret" type="button" data-remettre>Remettre à zéro</button></div>
+  <dialog data-dialogue-remettre><p>Effacer toutes les commandes et réglages de l’essai sur ce téléphone ?</p><div class="actions"><button class="bouton bouton-plein" type="button" data-confirmer-remettre>Oui, remettre à zéro</button><button class="bouton" type="button" data-fermer>Annuler</button></div></dialog>
+</div>
+</main>
+<script src="../assets/js/catalogue.js?v=20261202a" defer></script>
+<script src="../assets/js/boutique.js?v=20261202a" defer></script>
+</body>
+</html>

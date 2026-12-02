@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Passer ma commande | Cata cosmétique</title>
+<meta name="description" content="Commande chez Cata cosmétique : livraison à Niamey ou expédition, paiement par Amana ou NITA avec le code de transfert.">
+<meta name="theme-color" content="#071A36">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Passer ma commande | Cata cosmétique">
+<meta property="og:description" content="Commande chez Cata cosmétique : livraison à Niamey ou expédition, paiement par Amana ou NITA avec le code de transfert.">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/cata.css?v=20261202a">
+</head>
+<body data-page="commande" data-base="">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<p class="demo">Maquette de démonstration pour <b>Cata cosmétique</b> : les commandes restent sur cet appareil.</p>
+<div class="bandeau" data-bandeau hidden><a href="jeu-concours.html"><span data-bandeau-texte></span> <u>Voir le jeu</u></a></div>
+<header class="entete"><div class="cadre">
+  <a class="logo" href="index.html" aria-label="Cata cosmétique, accueil"><span class="mot">Cata</span><small>cosmétique</small></a>
+  <nav class="nav" aria-label="Menu principal">
+    <a href="boutique.html">Produits</a>
+    <a href="jeu-concours.html">Jeu-concours</a>
+    <a href="suivi.html">Suivre ma commande</a>
+    <a href="assistante.html">Poser une question</a>
+    <a href="aide.html">Aide</a>
+  </nav>
+  <a class="icone-bouton" href="panier.html" data-lien-panier aria-label="Mon panier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="compteur" data-panier-nombre hidden>0</span></a>
+  <button class="icone-bouton" type="button" data-menu aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+</div></header>
+<nav id="menu" aria-label="Menu">
+  <a href="boutique.html">Tous les produits <span aria-hidden="true">›</span></a>
+  <a href="jeu-concours.html">Jeu-concours : une chambre à gagner <span aria-hidden="true">›</span></a>
+  <a href="suivi.html">Suivre ma commande <span aria-hidden="true">›</span></a>
+  <a href="assistante.html">Poser une question <span aria-hidden="true">›</span></a>
+  <a href="aide.html">Livraison, paiement, questions <span aria-hidden="true">›</span></a>
+  <a href="panier.html">Mon panier <span aria-hidden="true">›</span></a>
+</nav>
+<main id="contenu">
+
+<div class="cadre page-tete"><h1>Ta commande en trois étapes</h1></div>
+<div class="cadre">
+  <div data-commande-vide hidden class="vide-bloc"><p class="vide-texte">Ton panier est vide.</p><a class="bouton bouton-plein" href="boutique.html">Voir les produits</a></div>
+  <div data-commande-fermee hidden class="vide-bloc"><p class="vide-texte">Cata a fermé les commandes pour le moment. Reviens un peu plus tard.</p></div>
+  <form class="formulaire colonnes" data-form-commande novalidate>
+    <div>
+      <fieldset>
+        <legend>Qui reçoit la commande ?</legend>
+        <div class="champ"><label for="nom">Nom et prénom</label><input id="nom" name="nom" autocomplete="name" required minlength="3"><small>Le livreur demandera ce nom.</small></div>
+        <div class="champ"><label for="nom-tirage">Nom à inscrire au jeu-concours, si ce n’est pas le tien</label><input id="nom-tirage" name="nom_tirage" autocomplete="off"><small>Un nom et prénom n’est inscrit qu’une fois. Laisse vide pour t’inscrire toi-même.</small></div>
+        <div class="champ"><label for="tel">Numéro joignable</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" required pattern="[+0-9 ]{8,16}" placeholder="Ex. 90 12 34 56"><small>Le livreur t’appelle sur ce numéro.</small></div>
+        <div class="champ"><label for="whatsapp">Numéro WhatsApp, s’il est différent</label><input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" pattern="[+0-9 ]{8,16}"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Où livrer ?</legend>
+        <div class="choix deux">
+          <label><input type="radio" name="mode" value="niamey" checked><span><b>À Niamey</b><span>Le livreur de Cata t’apporte ta commande. <em>confirmés par Cata</em></span></span></label>
+          <label><input type="radio" name="mode" value="niger"><span><b>Autre ville du Niger</b><span>Agadez, Maradi, Zinder, Dosso, Tahoua… <strong>+ 2 000 F CFA</strong></span></span></label>
+          <label><input type="radio" name="mode" value="afrique"><span><b>Lomé, Accra ou Cotonou</b><span>Envoi vers ces trois villes. <strong>+ 3 000 F CFA</strong></span></span></label>
+          <label><input type="radio" name="mode" value="gp"><span><b>France, Belgique, Sénégal</b><span>Un GP est une personne qui voyage en avion avec des colis. Cata t’annonce son prix avant le départ. <em>prix du GP payé à part</em></span></span></label>
+        </div>
+        <div data-si-mode="niamey" style="margin-top:14px">
+          <div class="champ"><label for="quartier">Quartier</label><input id="quartier" name="quartier" list="liste-quartiers" required><datalist id="liste-quartiers"><option value="Plateau"><option value="Koira Kano"><option value="Yantala"><option value="Lazaret"><option value="Bobiel"><option value="Talladjé"><option value="Dar Es Salam"><option value="Recasement"><option value="Kalley"><option value="Gamkallé"><option value="Harobanda"><option value="Banifandou"><option value="Boukoki"><option value="Cité Fayçal"><option value="Madina"><option value="Wadata"><option value="Koubia"><option value="Goudel"><option value="Saga"><option value="Kirkissoye"><option value="Francophonie"><option value="Bassora"><option value="Aéroport"><option value="Nogaré"></datalist></div>
+          <div class="champ"><label for="repere">Point de repère</label><input id="repere" name="repere" required placeholder="Ex. derrière la pharmacie, porte bleue"></div>
+        </div>
+        <div data-si-mode="ville" hidden style="margin-top:14px">
+          <div class="champ"><label for="ville">Ville (et pays si hors du Niger)</label><input id="ville" name="ville" list="liste-villes" required><datalist id="liste-villes"><option value="Maradi"><option value="Zinder"><option value="Tahoua"><option value="Dosso"><option value="Agadez"><option value="Tillabéri"><option value="Diffa"><option value="Birni N’Konni"><option value="Arlit"><option value="Gaya"><option value="Dogondoutchi"><option value="Madaoua"><option value="Tessaoua"><option value="Filingué"><option value="Lomé, Togo"><option value="Accra, Ghana"><option value="Cotonou, Bénin"><option value="Paris, France"><option value="Bruxelles, Belgique"><option value="Dakar, Sénégal"></datalist></div>
+          <div class="champ"><label for="destinataire">Qui récupère le colis ? (nom et numéro)</label><input id="destinataire" name="destinataire" required></div>
+          <div class="champ"><label for="compagnie">Gare ou compagnie de transport préférée (facultatif)</label><input id="compagnie" name="compagnie"></div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Comment tu paies ?</legend>
+        <div class="choix deux">
+          <label><input type="radio" name="moyen" value="nita" required><span><b>NITA</b><span>Dépôt NITA</span></span></label>
+          <label><input type="radio" name="moyen" value="amana" required><span><b>Amana</b><span>Dépôt Amana</span></span></label>
+        </div>
+        <div class="consigne" data-si-moyen="nita" hidden>
+          <p>Fais un dépôt NITA de</p><p class="montant" data-montant></p>
+          <p>au nom de <b data-compte-nom></b>, numéro :</p><p class="numero" data-compte-numero data-a-fournir="numéro NITA de Cata à confirmer"></p>
+          <small>Garde ton reçu, par SMS ou sur papier : son code permet à Cata de retrouver ton dépôt.</small>
+          <p class="avertissement-demo">Démonstration : n’envoie pas d’argent. Cette commande reste sur ce téléphone.</p>
+        </div>
+        <div class="consigne" data-si-moyen="amana" hidden>
+          <p>Fais un dépôt Amana de</p><p class="montant" data-montant></p>
+          <p>au nom de <b data-compte-nom></b>, numéro :</p><p class="numero" data-compte-numero data-a-fournir="numéro Amana de Cata à confirmer"></p>
+          <small>Garde ton reçu, par SMS ou sur papier : son code permet à Cata de retrouver ton dépôt.</small>
+          <p class="avertissement-demo">Démonstration : n’envoie pas d’argent. Cette commande reste sur ce téléphone.</p>
+        </div>
+        <div data-zone-code hidden>
+          <div class="champ"><label for="code">Code ou référence du dépôt</label><input id="code" name="code" minlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false"><small>Pas encore fait ton dépôt ? Valide quand même : tu reçois ton numéro de commande et tu ajoutes le code ensuite.</small></div>
+          <div class="champ"><label for="photo-recu">Photo ou capture du reçu (facultatif)</label><input id="photo-recu" type="file" accept="image/*" data-photo-recu><img class="photo-apercu" data-photo-apercu alt="Aperçu du reçu" hidden></div>
+        </div>
+        <div class="champ"><label for="note">Un mot pour Cata (facultatif)</label><textarea id="note" name="note" maxlength="300"></textarea></div>
+      </fieldset>
+      <button class="bouton bouton-plein bouton-large" type="submit">Valider ma commande</button>
+    </div>
+    <aside>
+      <h2 style="font-size:22px">Récapitulatif</h2>
+      <ul class="recap" data-recap></ul>
+      <div class="tirage-encart" data-tirage hidden></div>
+      <p class="vide-texte" style="font-size:14px;margin-top:12px">Cata prépare ta commande quand elle a retrouvé ton dépôt.</p>
+    </aside>
+  </form>
+</div>
+</main>
+<footer class="pied"><div class="cadre">
+  <div><a class="logo" href="index.html"><span class="mot">Cata</span><small>cosmétique</small></a>
+  <p>« Votre beauté, notre priorité ! » Les produits de Cata, à Niamey. Commande ici, paie par Amana ou NITA, suis ta commande sans attendre.</p><p>Téléphone : +227 70 73 79 19</p></div>
+  <div><h2>Commander</h2><ul><li><a href="boutique.html">Tous les produits</a></li><li><a href="jeu-concours.html">Jeu-concours</a></li><li><a href="panier.html">Mon panier</a></li><li><a href="suivi.html">Suivre ma commande</a></li></ul></div>
+  <div><h2>Cata</h2><ul><li><a href="https://www.tiktok.com/@catalinacosmetique" rel="noopener" target="_blank">TikTok @catalinacosmetique</a></li><li><a href="aide.html">Aide : livraison et paiement</a></li><li><a href="assistante.html">Poser une question</a></li><li><a href="conditions.html">Conditions de vente</a></li><li><a href="espace/index.html">Mon espace (Cata)</a></li></ul></div>
+  <p class="bas">Cata cosmétique, Niamey, Niger. Maquette de démonstration réalisée par AXEN. Photos des produits : illustrations, en attendant les photos de Cata.</p>
+</div></footer>
+<div class="barre-panier" data-barre-panier hidden><span data-barre-texte></span><a class="voir" href="panier.html">Panier</a><a class="bouton bouton-clair" href="commande.html">Commander</a></div>
+<script src="assets/js/catalogue.js?v=20261202a" defer></script>
+<script src="assets/js/boutique.js?v=20261202a" defer></script>
+</body>
+</html>
